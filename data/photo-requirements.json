@@ -10,7 +10,7 @@
   "company": "QMETER L.L.C-FZ",
   "url": "https://ovalight.com"
  },
- "date_modified": "2026-10-08",
+ "date_modified": "2026-12-03",
  "record_count": 156,
  "country_count": 52,
  "notes": "Summaries of what each authority publishes; the official source prevails. Confidence: high = every rule confirmed on an official source; medium = some details ambiguous or unconfirmed; low = no official page could be read (secondary sources). Ranges use null for an unpublished bound. 1 MB = 1000 KB unless the source gives an exact byte limit.",
@@ -57,8 +57,13 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
+    {
+     "url": "https://immi.homeaffairs.gov.au/citizenship/photo-requirements-for-citizenship-applications",
+     "title": "Photo requirements for citizenship applications",
+     "publisher": "immi.homeaffairs.gov.au (Department of Home Affairs)"
+    },
     {
      "url": "https://immi.homeaffairs.gov.au/form-listing/forms/1300t.pdf",
      "title": "Form 1300t Application for Australian citizenship (design date 03/26), via Wayback 2026-05-27",
@@ -108,7 +113,7 @@
    "photo_capture": "self",
    "print_requirement": "lab_print_only",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.passports.gov.au/help/passport-photos",
@@ -134,6 +139,11 @@
      "url": "https://www.passports.gov.au/news/understanding-passport-photo-guidelines",
      "title": "Understanding passport photo guidelines (news, 16 Feb 2026)",
      "publisher": "passports.gov.au"
+    },
+    {
+     "url": "https://www.passports.gov.au/online-renewal",
+     "title": "Online passport renewal (photo code from a photo provider)",
+     "publisher": "passports.gov.au (Australian Passport Office)"
     }
    ]
   },
@@ -190,7 +200,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-07",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://immi.homeaffairs.gov.au/help-support/applying-online-or-on-paper/online/attach-documents-to-your-application",
@@ -329,7 +339,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.mfa.gov.az/az/category/viza/vizanin-verilmesi-ucun-teleb-olunan-senedler",
@@ -393,7 +403,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.iga.gov.bh/Media/Others/ID%20card%20photo/ID%20Card%20Photo%20Requierments%20English.pdf",
@@ -453,12 +463,17 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
-     "url": "https://www.npra.gov.bh/en/services/passports/issuance-of-passport/",
-     "title": "Passport Issuance – required documents",
+     "url": "https://services.interior.gov.bh/service/replacement-of-lost-or-damaged-passport-0-0/",
+     "title": "Issuance of regular passport (إصدار جواز السفر العادي) – required documents",
      "publisher": "Nationality, Passports & Residence Affairs (NPRA)"
+    },
+    {
+     "url": "https://services.interior.gov.bh/service/passport-renewal/",
+     "title": "Regular passport replacement (استبدال جواز السفر العادي) – required documents",
+     "publisher": "Ministry of Interior, Kingdom of Bahrain (NPRA)"
     }
    ]
   },
@@ -497,11 +512,11 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.epassport.gov.bd/api/v1/landing/instruction/instructions",
-     "title": "e-Passport instructions item 22 (API content, Wayback snapshot 2026-05-17; lastModified 2025-05-05)",
+     "title": "e-Passport instructions item 21 (API content, Wayback snapshot 2026-05-17; lastModified 2025-05-05)",
      "publisher": "Department of Immigration & Passports, Bangladesh"
     },
     {
@@ -639,7 +654,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://visa.gov.bd/",
@@ -681,7 +696,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/D10977.htm",
@@ -711,18 +726,23 @@
    "expression": null,
    "glasses": null,
    "head_covering": null,
-   "children": "In-person attendance mandatory for every applicant including minors.",
+   "children": "In-person attendance mandatory for every applicant including minors. Children under 5 also bring a recent 5×7 cm colour photo on a white background.",
    "max_photo_age_months": null,
    "home_photo_accepted": false,
    "photo_capture": "office",
    "print_requirement": "not_applicable",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-11-26",
    "sources": [
     {
      "url": "https://www.gov.br/pt-br/servicos/obter-passaporte-comum-para-brasileiro",
      "title": "Obter passaporte comum para brasileiro",
      "publisher": "gov.br"
+    },
+    {
+     "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/documentacao/lista-brasileiro",
+     "title": "Passaporte: documentação necessária (brasileiro)",
+     "publisher": "Polícia Federal"
     }
    ]
   },
@@ -990,7 +1010,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/temporary-resident-visa-application-photograph-specifications.html",
@@ -1063,7 +1083,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://us.china-embassy.gov.cn/chn/lsfw/zj/hzlxz/201903/t20190309_5098803.htm",
@@ -1133,7 +1153,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/201612/t20161206_4410998.htm",
@@ -1149,6 +1169,11 @@
      "url": "https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202509/t20250918_11710637.htm",
      "title": "Notice on the Launch of the China Online Visa Application System",
      "publisher": "Embassy of the PRC in the USA"
+    },
+    {
+     "url": "https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/201612/W020210801080249838040.jpg",
+     "title": "Photo Requirements for Chinese Visa Application (MFA poster)",
+     "publisher": "Department of Consular Affairs, MFA of the PRC (via Chinese Embassy in the US)"
     }
    ]
   },
@@ -1279,7 +1304,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.mfa.gov.eg/ar/ConsularServicesAndTransactions/Details/73",
@@ -1338,7 +1363,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://egyptembassy.net/consular-services/visas-travel/visa-requirements/",
@@ -1394,7 +1419,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-07",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.evisa.gov.et/",
@@ -1624,7 +1649,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://france-visas.gouv.fr/en/faq",
@@ -1820,7 +1845,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-08",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.gesetze-im-internet.de/fev_2010/__21.html",
@@ -2074,7 +2099,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-07",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.leuphana.de/services/career-service/bewerben/die-schriftliche-bewerbung/deckblatt-und-foto.html",
@@ -2305,7 +2330,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://evisa.immigration.gov.gh/applicant-guide.html#photo",
@@ -2414,7 +2439,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
@@ -2484,7 +2509,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://ociservices.gov.in/onlineOCI/faq",
@@ -2548,7 +2573,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://mportal.passportindia.gov.in/pdf/Guidelines_for_ICAO_Compliant_Photographs_for_Passport_Applications.pdf",
@@ -2677,7 +2702,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://indianvisaonline.gov.in/visa/instruction.html",
@@ -2731,7 +2756,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-07",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://sscasn.bkn.go.id/faq",
@@ -2868,12 +2893,22 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://skck.polri.go.id/",
      "title": "SKCK - Syarat & Ketentuan",
      "publisher": "Kepolisian Negara Republik Indonesia (Polri)"
+    },
+    {
+     "url": "https://tribratanews.maluku.polri.go.id/skck-online",
+     "title": "SKCK Online - persyaratan (Polda Maluku)",
+     "publisher": "Kepolisian Daerah Maluku (Polri)"
+    },
+    {
+     "url": "https://sisdivkum.polri.go.id/storage/library/file/8423-PERATURAN_KEPOLISIAN_NEGARA_REPUBLIK_INDONESIA.pdf",
+     "title": "Peraturan Kepolisian Nomor 1 Tahun 2026 tentang Penerbitan SKCK",
+     "publisher": "Divisi Hukum Polri (sisdivkum.polri.go.id)"
     }
    ]
   },
@@ -2990,7 +3025,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.ireland.ie/en/dfa/passports/photo-guidelines/",
@@ -3228,7 +3263,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.cartaidentita.interno.gov.it/richiedi/modalita-di-acquisizione-delle-foto/",
@@ -3280,7 +3315,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.poliziadistato.it/articolo/10301",
@@ -3344,7 +3379,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-07",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.evisa.mofa.go.jp/faq",
@@ -3435,7 +3470,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.kojinbango-card.go.jp/apprec/apply/facephoto/",
@@ -3500,7 +3535,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.mofa.go.jp/mofaj/toko/passport/ic_photo.html",
@@ -3571,7 +3606,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.moj.go.jp/isa/applications/status/photo_info_00002.html",
@@ -3599,9 +3634,9 @@
    "title": "Japan Visa Photo",
    "page_url": "https://ovalight.com/en/japan/visa-photo/",
    "print": {
-    "width_mm": 45,
+    "width_mm": 35,
     "height_mm": 45,
-    "width_in": 1.77,
+    "width_in": 1.38,
     "height_in": 1.77,
     "defined_in": "mm"
    },
@@ -3623,17 +3658,27 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
-     "url": "https://www.mofa.go.jp/j_info/visit/visa/pdfs/application1.pdf",
-     "title": "Visa Application Form to Enter Japan (photo box: 45mm x 45mm or 2in x 2in)",
+     "url": "https://www.mofa.go.jp/files/000124525.pdf",
+     "title": "Visa Application Form to Enter Japan, English (photo box: 45mm × 35mm; file dated October 2026)",
+     "publisher": "Ministry of Foreign Affairs of Japan"
+    },
+    {
+     "url": "https://www.mofa.go.jp/j_info/visit/visa/index.html",
+     "title": "VISA - application forms (links the current form)",
      "publisher": "Ministry of Foreign Affairs of Japan"
     },
     {
      "url": "https://www.id.emb-japan.go.jp/itpr_id/visa.html",
      "title": "Embassy of Japan in Indonesia - visa page (ukuran foto 3,5 cm x 4,5 cm)",
      "publisher": "Embassy of Japan in Indonesia"
+    },
+    {
+     "url": "https://www.tm.emb-japan.go.jp/itpr_ja/11_000001_00211.html",
+     "title": "Change in Photo Standards for Visa Application Forms (1 March 2022)",
+     "publisher": "Embassy of Japan in Turkmenistan"
     },
     {
      "url": "https://www.mofa.go.jp/j_info/visit/visa/faq.html",
@@ -3840,12 +3885,17 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.vmp.gov.kz/",
      "title": "Visa information (Visa and Migration Portal content)",
      "publisher": "vmp.gov.kz"
+    },
+    {
+     "url": "https://www.gov.kz/memleket/entities/mfa-hamburg/press/article/details/219433?lang=en",
+     "title": "Issuance and Extension of Visas",
+     "publisher": "Consulate General of Kazakhstan in Hamburg (MFA RK, gov.kz)"
     }
    ]
   },
@@ -3891,7 +3941,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.etakenya.go.ke/how-to-apply",
@@ -4092,7 +4142,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://kuwaitvisa.moi.gov.kw/assets/i18n/en.json",
@@ -4144,7 +4194,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.general-security.gov.lb/ar/posts/80",
@@ -4196,7 +4246,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.general-security.gov.lb/en/posts/61",
@@ -4291,15 +4341,15 @@
     "hex": "#FFFFFF"
    },
    "expression": "No rule is written; the official sample shows a neutral expression with the mouth closed, facing the camera.",
-   "glasses": "Not allowed: no glasses, contact lenses or accessories on your face, ears or head.",
-   "head_covering": "If you wear a tudung (hijab), it must be dark and plain (no pattern) and must not cover your face.",
+   "glasses": "No glasses. Contact lenses are allowed only if they are uncoloured and do not reflect light; small earrings or nose and ear studs are allowed if they do not reflect light.",
+   "head_covering": "A tudung, hijab or turban must not cover the eyebrows or the face.",
    "children": "Online renewal is only for applicants aged 13 and over; younger children must apply at an immigration counter, where the photo is taken. Applicants under 18 collect the passport with a parent or guardian.",
    "max_photo_age_months": 1,
    "home_photo_accepted": true,
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-07",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://imigresen-online.imi.gov.my/eservices/myPasport?passportPMA",
@@ -4379,7 +4429,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://malaysiavisa.imi.gov.my/evisa/assets/images/samples/sample-passport-photo-req.png",
@@ -4547,7 +4597,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.acces-maroc.ma/assets/docs/Conditions%20utilisation%20eVisa%20-%20Fr.pdf",
@@ -4627,9 +4677,8 @@
    "top_margin_mm": null,
    "background": {
     "allowed": [
-     "light blue (sky blue)",
      "light grey",
-     "white"
+     "light blue (sky blue)"
     ],
     "hex": null
    },
@@ -4642,7 +4691,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.passeport.ma/Home/PiecesAuMaroc",
@@ -4704,7 +4753,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.rijksoverheid.nl/themas/migratie-en-reizen/paspoort-en-identiteitskaart/eisen-pasfoto-paspoort-id-kaart",
@@ -4771,7 +4820,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.rijksoverheid.nl/themas/migratie-en-reizen/paspoort-en-identiteitskaart/eisen-pasfoto-paspoort-id-kaart",
@@ -4845,17 +4894,12 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.passports.govt.nz/passport-photos/",
      "title": "Passport photos",
      "publisher": "passports.govt.nz (Department of Internal Affairs)"
-    },
-    {
-     "url": "https://www.passports.govt.nz/passport-photos/check-your-photo-meets-the-technical-requirements/",
-     "title": "Check your photo meets the technical requirements",
-     "publisher": "passports.govt.nz"
     },
     {
      "url": "https://www.passports.govt.nz/__data/assets/pdf_file/0024/54753/PAS300-Application-for-a-NZ-passport-Adult-renewal_260408.pdf",
@@ -5008,7 +5052,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://passport.immigration.gov.ng/",
@@ -5194,9 +5238,10 @@
     "max_px": null,
     "aspect": "350:467 (~3:4)",
     "min_kb": null,
-    "max_kb": 3072,
+    "max_kb": 20,
     "formats": [
-     "jpeg"
+     "jpeg",
+     "png"
     ]
    },
    "head_height_mm": {
@@ -5221,7 +5266,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://dgip.gov.pk/eServices/online-passport.php",
@@ -5235,12 +5280,12 @@
     },
     {
      "url": "https://onlinemrp.dgip.gov.pk/photo-requirements/",
-     "title": "Capturing your Photograph - Online Passport (Wayback snapshot 2024-06-09)",
+     "title": "Photograph Requirements - e-Services Portal (photograph up to 20KB)",
      "publisher": "Directorate General of Immigration & Passports"
     },
     {
      "url": "https://onlinemrp.dgip.gov.pk/doc-upload-guidelines/",
-     "title": "How to Upload Documents - Online Passport (Wayback snapshot 2026-02-02)",
+     "title": "Attaching Documents - e-Services Portal (photograph: 20KB; JPEG, JPG, PNG)",
      "publisher": "Directorate General of Immigration & Passports"
     }
    ]
@@ -5292,7 +5337,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://visa.nadra.gov.pk/photograph-guide/",
@@ -5345,7 +5390,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-07",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://etravel.gov.ph/",
@@ -5355,16 +5400,6 @@
     {
      "url": "https://etravel.gov.ph/_next/static/chunks/9338-744e4fcb85ed8d62.js",
      "title": "eTravel personal-information form module (validation: photo_url required; uploader 'Take a photo or upload a file.')",
-     "publisher": "Government of the Philippines (DICT)"
-    },
-    {
-     "url": "https://etravel.gov.ph/_next/static/chunks/6750-9057c0c7c5617aa7.js",
-     "title": "eTravel upload constants (image/jpeg, image/png; 5242880-byte limit)",
-     "publisher": "Government of the Philippines (DICT)"
-    },
-    {
-     "url": "https://etravel.gov.ph/_next/static/chunks/5446-4f024392f70d2d7f.js",
-     "title": "eTravel travel-details validation (photo re-checked when citizenship = PH)",
      "publisher": "Government of the Philippines (DICT)"
     }
    ]
@@ -5516,7 +5551,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.gov.pl/web/gov/zdjecie-do-dowodu-lub-paszportu",
@@ -5582,7 +5617,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.gov.pl/web/gov/zdjecie-do-dowodu-lub-paszportu",
@@ -5728,7 +5763,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-07",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://pequim.embaixadaportugal.mne.gov.pt/files/Documentos/Informa%C3%A7%C3%A3o_vistos/2._Visto_Schengen-Turismo_PT-CN-EN.pdf",
@@ -5832,7 +5867,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://beta-cms.hayya.qa/wp-content/uploads/2025/06/Hayya-Guidelines-EN-2.pdf",
@@ -5958,7 +5993,7 @@
    "head_height_mm": null,
    "head_height_pct": {
     "min": 70,
-    "max": 80
+    "max": 74
    },
    "eye_line_from_bottom_mm": null,
    "top_margin_mm": null,
@@ -5977,7 +6012,7 @@
    "photo_capture": "self",
    "print_requirement": "not_applicable",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://evisa.kdmid.ru/",
@@ -6030,7 +6065,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.garant.ru/products/ipo/prime/doc/400064732/",
@@ -6080,7 +6115,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.consultant.ru/document/cons_doc_LAW_384459/ee0dfa9835accfbbf04b9eeeaa0ae14988702b1f/",
@@ -6173,7 +6208,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.kdmid.ru/cons/visas/",
@@ -6228,7 +6263,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://visa.visitsaudi.com/Home/PhotoSpecifications",
@@ -6287,7 +6322,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://ksavisa.sa/assets/i18n/en.json",
@@ -6433,7 +6468,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R0810-20240628",
@@ -6464,6 +6499,11 @@
      "url": "https://manila.diplo.de/resource/blob/1991220/1d80fa91fd818e1dc53677698e190267/download-passport-photo-data.pdf",
      "title": "German Embassy Manila - Photograph specifications (face 32-36 mm, 70-80%)",
      "publisher": "diplo.de"
+    },
+    {
+     "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/supporting_documents_overview/photo.html",
+     "title": "Photograph - supporting documents overview (visa applications)",
+     "publisher": "Ministry of Foreign Affairs of the Czech Republic"
     }
    ]
   },
@@ -6510,7 +6550,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.ica.gov.sg/docs/default-source/ica/ipses/sc-document-checklist.pdf",
@@ -6523,7 +6563,7 @@
      "publisher": "Immigration & Checkpoints Authority (ICA), Singapore"
     },
     {
-     "url": "https://www.ica.gov.sg/images/default-source/default-album/resize.jpg",
+     "url": "https://www.ica.gov.sg/images/ica/default-album/resize.jpg",
      "title": "ICA Photo Guidelines - Dos and Don'ts image",
      "publisher": "ICA Singapore"
     }
@@ -6572,7 +6612,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.ica.gov.sg/docs/default-source/ica/ipses/ltvp-document-checklist.pdf",
@@ -6585,7 +6625,7 @@
      "publisher": "Immigration & Checkpoints Authority (ICA), Singapore"
     },
     {
-     "url": "https://www.ica.gov.sg/images/default-source/default-album/resize.jpg",
+     "url": "https://www.ica.gov.sg/images/ica/default-album/resize.jpg",
      "title": "ICA Photo Guidelines - Dos and Don'ts image",
      "publisher": "ICA Singapore"
     }
@@ -6643,7 +6683,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.ica.gov.sg/documents/ic/re-registration",
@@ -6661,7 +6701,7 @@
      "publisher": "Immigration & Checkpoints Authority (ICA), Singapore"
     },
     {
-     "url": "https://www.ica.gov.sg/images/default-source/default-album/resize.jpg",
+     "url": "https://www.ica.gov.sg/images/ica/default-album/resize.jpg",
      "title": "ICA Photo Guidelines - Dos and Don'ts image",
      "publisher": "ICA Singapore"
     }
@@ -6719,7 +6759,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.ica.gov.sg/photo-guidelines",
@@ -6727,28 +6767,13 @@
      "publisher": "Immigration & Checkpoints Authority (ICA), Singapore"
     },
     {
-     "url": "https://www.ica.gov.sg/images/default-source/default-album/resize.jpg",
+     "url": "https://www.ica.gov.sg/images/ica/default-album/resize.jpg",
      "title": "ICA Photo Guidelines - Dos and Don'ts image",
      "publisher": "ICA Singapore"
     },
     {
      "url": "https://www.ica.gov.sg/documents/passport/apply",
      "title": "Apply for Passport",
-     "publisher": "ICA Singapore"
-    },
-    {
-     "url": "https://www.ica.gov.sg/news-and-publications/newsroom/media-release/946",
-     "title": "ICA media release 'Moving Towards a New Generation of Passports' (35x45 mm, 25-35 mm chin to crown)",
-     "publisher": "ICA Singapore"
-    },
-    {
-     "url": "https://www.ica.gov.sg/news-and-publications/newsroom/media-release/406",
-     "title": "ICA media release on eIACS (photo 35x45 mm, 25-35 mm chin to crown)",
-     "publisher": "ICA Singapore"
-    },
-    {
-     "url": "https://www.ica.gov.sg/news-and-publications/newsroom/media-release/345",
-     "title": "ICA reply 'Passport-renewal system alerts on photo file sizes' (face 25-45 mm chin to crown, shoulders visible)",
      "publisher": "ICA Singapore"
     }
    ]
@@ -6796,7 +6821,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.ica.gov.sg/docs/default-source/ica/ipses/pr-document-checklist.pdf",
@@ -6809,7 +6834,7 @@
      "publisher": "Immigration & Checkpoints Authority (ICA), Singapore"
     },
     {
-     "url": "https://www.ica.gov.sg/images/default-source/default-album/resize.jpg",
+     "url": "https://www.ica.gov.sg/images/ica/default-album/resize.jpg",
      "title": "ICA Photo Guidelines - Dos and Don'ts image",
      "publisher": "ICA Singapore"
     }
@@ -6864,7 +6889,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements/visa-detail-page/india",
@@ -7063,7 +7088,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-07",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.dha.gov.za/index.php/immigration-services/types-of-visas",
@@ -7156,7 +7181,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.safedriving.or.kr/resources/img/photo_yes2024.png",
@@ -7216,7 +7241,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-07",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.k-eta.go.kr/portal/board/viewboardlist.do?tmpltNm=faq2&category=&keyWord=&pageIndex=4",
@@ -7289,7 +7314,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.passport.go.kr/home/kor/contents.do?menuPos=32",
@@ -7349,7 +7374,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.hikorea.go.kr/info/InfoDatail.pt?CAT_SEQ=182&PARENT_ID=139",
@@ -7396,7 +7421,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.law.go.kr/법령/주민등록법시행령",
@@ -7407,6 +7432,16 @@
      "url": "https://www.law.go.kr/법령/주민등록법시행규칙",
      "title": "주민등록법 시행규칙 제9조 (주민등록증 발급용 사진의 보완)",
      "publisher": "Korea Ministry of Government Legislation (국가법령정보센터)"
+    },
+    {
+     "url": "https://www.mois.go.kr/frt/sub/a06/b06/IDCard_3/screen.do",
+     "title": "행정안전부 – 주민등록증 (발급·재발급 안내)",
+     "publisher": "Ministry of the Interior and Safety (Korea)"
+    },
+    {
+     "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000018",
+     "title": "정부24 – 주민등록증 재발급 신청",
+     "publisher": "Government24 (Ministry of the Interior and Safety)"
     }
    ]
   },
@@ -7443,7 +7478,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.visa.go.kr/openPage.do?MENU_ID=10105",
@@ -7492,7 +7527,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_410",
@@ -7546,7 +7581,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1084",
@@ -7604,7 +7639,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.ris.gov.tw/documents/html/5/3/187.html",
@@ -7659,15 +7694,15 @@
     "hex": "#FFFFFF"
    },
    "expression": "Eyes looking at the lens, both open; natural, not exaggerated expression, mouth closed (no teeth) - exception for physiological reasons.",
-   "glasses": "Eyes clearly visible, no flash reflection, no tinted glasses (except visually impaired); frames must not cover any part of the eyes (avoid thick frames); no coloured contact lenses or pupil-enlarging lenses.",
-   "head_covering": "No hat. Religious headscarf allowed if facial features from bottom of chin to top of forehead and both sides of the face are clearly shown.",
+   "glasses": "Eyes clearly visible, no flash reflection or strong lens distortion; no tinted or black lenses (except for the visually impaired); thick frames are not allowed, and frames must not cover the eyes; no coloured or black contact lenses or pupil-enlarging lenses.",
+   "head_covering": "No hat, headscarf or large head accessories that cover the face or change the outline of the head (for example headbands over the forehead, Bluetooth earphones or large earrings). Exceptions for religious or medical reasons (with a medical certificate); the face from chin to forehead and both cheeks must stay visible.",
    "children": "Infant photos must show only the applicant (no chair back, toys, pacifier, other people or helper's hands).",
    "max_photo_age_months": 6,
    "home_photo_accepted": true,
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.boca.gov.tw/np-25-1.html",
@@ -7677,6 +7712,11 @@
     {
      "url": "https://www.boca.gov.tw/np-418-1.html",
      "title": "有條件式線上申換護照專區",
+     "publisher": "Bureau of Consular Affairs, MOFA (Taiwan)"
+    },
+    {
+     "url": "https://ppass.boca.gov.tw/cp-48-237-abd62-2.html",
+     "title": "Online passport form FAQ: photo file specification (413 x 531 px, up to 5 MB)",
      "publisher": "Bureau of Consular Affairs, MOFA (Taiwan)"
     }
    ]
@@ -7732,7 +7772,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.immigration.gov.tw/5385/7244/7250/7317/居留/29996/",
@@ -7791,7 +7831,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.boca.gov.tw/cp-400-76-e701b-1.html",
@@ -7884,7 +7924,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-07",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.thaievisa.go.th/",
@@ -7902,8 +7942,8 @@
      "publisher": "Ministry of Foreign Affairs of the Kingdom of Thailand"
     },
     {
-     "url": "https://london.thaiembassy.org/en/page/visa-general-information?menu=64cd03802f080d54bb16df93",
-     "title": "Visa General Information - photograph specifications (edited 2026-09-08)",
+     "url": "https://london.thaiembassy.org/en/page/how-to-apply-for-a-thai-e-visa",
+     "title": "How to apply for a Thai e-Visa (Step 3)",
      "publisher": "Royal Thai Embassy, London"
     },
     {
@@ -7915,11 +7955,6 @@
      "url": "https://image.mfa.go.th/mfa/0/eb9u2bRVs7/VISA/2025/FAQs_on_Thailand_s_e-visa/FAQs_on_Thailand.pdf",
      "title": "Thailand's E-Visa System in Pakistan (FAQ PDF, March 2025)",
      "publisher": "Royal Thai Embassy, Islamabad"
-    },
-    {
-     "url": "https://image.mfa.go.th/mfa/0/i5u3xdVC4S/Visa/evisa-common-mistake.pdf",
-     "title": "Common Mistakes in Applying for Thai e-Visas (PDF, Feb 2025)",
-     "publisher": "Ministry of Foreign Affairs of Thailand (mission document)"
     }
    ]
   },
@@ -7958,7 +7993,7 @@
    "photo_capture": "self",
    "print_requirement": "lab_print_only",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.nvi.gov.tr/istanbul/biyometrik-fotograf-nasil-olmalidir",
@@ -8007,7 +8042,7 @@
    "photo_capture": "self",
    "print_requirement": "lab_print_only",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.nvi.gov.tr/sss-pasaport-hizmetleri",
@@ -8062,7 +8097,7 @@
    "photo_capture": "self",
    "print_requirement": "lab_print_only",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://e-ikamet.goc.gov.tr/Ikamet/BasvuruIstenenBelgeler/BasvuruFormuIstenenBelgeler?tur=5",
@@ -8083,6 +8118,11 @@
      "url": "https://www.sis.itu.edu.tr/TR/ogrenci/uluslararasi-ogrenci/oturmaiznifiles/ICAO.pdf",
      "title": "İkamet izni fotoğraf özellikleri (ICAO.pdf, copy of Göç İdaresi guidance hosted by ITU)",
      "publisher": "itu.edu.tr"
+    },
+    {
+     "url": "https://samsun.goc.gov.tr/ogrenci-ikamet-izni-basvurulari-icin-gerekli-evraklar",
+     "title": "Öğrenci İkamet İzni Başvuruları İçin Gerekli Evraklar",
+     "publisher": "Samsun İl Göç İdaresi Müdürlüğü"
     }
    ]
   },
@@ -8207,7 +8247,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://icp.gov.ae/wp-content/themes/ica_v3/assets/images/servicesGuideEN2024.pdf",
@@ -8285,7 +8325,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://icp.gov.ae/wp-content/themes/ica_v3/assets/images/servicesGuideEN2024.pdf",
@@ -8358,7 +8398,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://icp.gov.ae/wp-content/themes/ica_v3/assets/images/servicesGuideEN2024.pdf",
@@ -8441,7 +8481,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://icp.gov.ae/wp-content/themes/ica_v3/assets/images/servicesGuideEN2024.pdf",
@@ -8525,7 +8565,7 @@
    "photo_capture": "self",
    "print_requirement": "not_applicable",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.gov.uk/eta",
@@ -8591,7 +8631,7 @@
    "photo_capture": "self",
    "print_requirement": "lab_print_only",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.gov.uk/photos-for-passports",
@@ -8602,6 +8642,11 @@
      "url": "https://www.gov.uk/apply-first-adult-passport",
      "title": "Apply for your first adult passport",
      "publisher": "GOV.UK"
+    },
+    {
+     "url": "https://www.gov.uk/photos-for-passports/photo-requirements",
+     "title": "Get a passport photo: Printed photos",
+     "publisher": "GOV.UK (HM Passport Office)"
     }
    ]
   },
@@ -8696,7 +8741,7 @@
    "photo_capture": "self",
    "print_requirement": "not_applicable",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos.html",
@@ -8712,6 +8757,11 @@
      "url": "https://travel.state.gov/content/travel/en/us-visas/immigrate/diversity-visa-program-entry/diversity-visa-instructions.html",
      "title": "Diversity Visa Program Instructions page",
      "publisher": "travel.state.gov (U.S. Department of State)"
+    },
+    {
+     "url": "https://public-inspection.federalregister.gov/2026-04737.pdf",
+     "title": "Visas: Enhancing Vetting and Combatting Fraud in the Diversity Immigrant Visa Program (final rule, 22 CFR 42.33)",
+     "publisher": "U.S. Department of State / Federal Register"
     }
    ]
   },
@@ -8757,7 +8807,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.uscis.gov/sites/default/files/document/forms/i-485instr.pdf",
@@ -8886,7 +8936,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://travel.state.gov/en/passports/apply/help/photos.html",
@@ -8966,7 +9016,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos.html",
@@ -9031,7 +9081,7 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-07",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://e-visa.gov.uz/assets/localization/en.json",
@@ -9120,13 +9170,13 @@
    "expression": "Face looking straight (mặt nhìn thẳng), clear face.",
    "glasses": "Not allowed (không đeo kính).",
    "head_covering": "Bareheaded (đầu để trần); both ears must be visible (rõ hai tai).",
-   "children": "Under-14 use form TK01a, signed by legal representative; same photo rule.",
+   "children": "Children under 14 use form TK01a, signed by a legal representative, and receive a passport without a chip; the same photo rule applies.",
    "max_photo_age_months": 6,
    "home_photo_accepted": true,
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "medium",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://dichvucong.bocongan.gov.vn/bocongan/bothutuc/tthc?matt=29497",
@@ -9137,6 +9187,11 @@
      "url": "https://dichvucong.bocongan.gov.vn/bocongan/bothutuc/tthc?matt=26270",
      "title": "Cấp hộ chiếu phổ thông ở trong nước (thực hiện tại cấp trung ương)",
      "publisher": "Bộ Công an (Ministry of Public Security)"
+    },
+    {
+     "url": "https://bocongan.gov.vn/media/bca-media/library-20260723141536-cbedb0de-d78c-400d-a539-d8a4a7d174d5-danh-muc-thu-tuc-hanh-chinh.docx",
+     "title": "Amended administrative procedures, exit and entry (Decision 4245, 1 July 2026)",
+     "publisher": "Ministry of Public Security (bocongan.gov.vn)"
     }
    ]
   },
@@ -9162,7 +9217,7 @@
     "max_px": null,
     "aspect": "2:3",
     "min_kb": null,
-    "max_kb": 2048,
+    "max_kb": 1999,
     "formats": [
      "jpeg"
     ]
@@ -9186,8 +9241,13 @@
    "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
+    {
+     "url": "https://evisa.gov.vn/instruction",
+     "title": "Instruction (Step 1: portrait 4x6 cm, JPG/JPEG, less than 2MB, white background)",
+     "publisher": "Vietnam Immigration Department, Ministry of Public Security"
+    },
     {
      "url": "https://evisa.gov.vn/",
      "title": "Vietnam National Electronic Visa system (portal UI text)",
