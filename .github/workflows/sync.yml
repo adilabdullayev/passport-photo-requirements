@@ -1,0 +1,61 @@
+# Daily copy of the open dataset published at https://ovalight.com/data/ (CC BY 4.0).
+# Commits only when the data changed; uses the repository's own token, no other credentials.
+name: Sync data from ovalight.com
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download the dataset
+        run: |
+          set -euo pipefail
+          UA="Mozilla/5.0 (compatible; OvalightDatasetSync/1.0; +https://ovalight.com/)"
+          for f in photo-requirements.csv photo-requirements.json; do
+            curl -fsS --retry 3 -A "$UA" -o "data/$f.new" "https://ovalight.com/data/$f"
+          done
+          # Refuse anything that is not the dataset (an error page, an empty or truncated file).
+          python3 - <<'PY'
+          import csv, json, pathlib
+          j = json.loads(pathlib.Path("data/photo-requirements.json.new").read_text())
+          n = j["record_count"]
+          assert n == len(j["records"]) and n >= 100, f"unexpected record count {n}"
+          assert j["license"].startswith("https://creativecommons.org/licenses/by/4.0"), j["license"]
+          rows = list(csv.reader(pathlib.Path("data/photo-requirements.csv.new").open(newline="")))
+          assert len(rows) == n + 1, f"CSV has {len(rows) - 1} rows, JSON {n}"
+          PY
+          mv data/photo-requirements.csv.new data/photo-requirements.csv
+          mv data/photo-requirements.json.new data/photo-requirements.json
+      - name: Update the counts in the README
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, re
+          j = json.loads(pathlib.Path("data/photo-requirements.json").read_text())
+          p = pathlib.Path("README.md")
+          p.write_text(re.sub(r"\*\*\d+ passport, visa and ID documents in \d+ countries\*\*",
+                              f"**{j['record_count']} passport, visa and ID documents in {j['country_count']} countries**", p.read_text()))
+          PY
+      - name: Commit if changed
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain)" ]; then echo "Already up to date."; exit 0; fi
+          read -r N C D < <(python3 -c "import json; j=json.load(open('data/photo-requirements.json')); print(j['record_count'], j['country_count'], j['date_modified'])")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Data as of $D: $N documents, $C countries"
+          git push -q
+          echo "Pushed: $N documents, $C countries, data as of $D."
