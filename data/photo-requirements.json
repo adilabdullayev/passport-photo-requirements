@@ -11,7 +11,7 @@
   "url": "https://ovalight.com"
  },
  "date_modified": "2026-12-03",
- "record_count": 156,
+ "record_count": 157,
  "country_count": 52,
  "notes": "Summaries of what each authority publishes; the official source prevails. Confidence: high = every rule confirmed on an official source; medium = some details ambiguous or unconfirmed; low = no official page could be read (secondary sources). Ranges use null for an unpublished bound. 1 MB = 1000 KB unless the source gives an exact byte limit.",
  "records": [
@@ -1863,7 +1863,7 @@
      "publisher": "gesetze-im-internet.de (Bundesministerium der Justiz)"
     },
     {
-     "url": "https://www.bundesdruckerei.de/de/system/files/dokumente/pdf/Fotomustertafel-72dpi.pdf",
+     "url": "https://www.bundesdruckerei-gmbh.de/files/dokumente/pdf/fotomustertafel.pdf",
      "title": "Fotomustertafel — Qualitätsmerkmale biometrischer Fotos für Dokumente (Stand Juli 2025), linked by Stuttgart Führerscheinstelle",
      "publisher": "Bundesdruckerei / Bundesministerium des Innern"
     },
@@ -2399,6 +2399,60 @@
    ]
   },
   {
+   "id": "in-passport-child-under4",
+   "country_code": "IN",
+   "country": "India",
+   "document_type": "passport",
+   "document": "Indian Passport - printed photo for children under 4 (carried to the PSK / POPSK appointment)",
+   "title": "India Child Passport (under 4) Photo",
+   "page_url": "https://ovalight.com/en/india/child-passport-photo/",
+   "print": {
+    "width_mm": 35,
+    "height_mm": 45,
+    "width_in": 1.38,
+    "height_in": 1.77,
+    "defined_in": "mm"
+   },
+   "digital": null,
+   "head_height_mm": null,
+   "head_height_pct": null,
+   "eye_line_from_bottom_mm": null,
+   "top_margin_mm": null,
+   "background": {
+    "allowed": [
+     "white"
+    ],
+    "hex": "#FFFFFF"
+   },
+   "expression": "Natural expression, looking directly at the camera, eyes open and clearly visible, full face, front view, head centred.",
+   "glasses": null,
+   "head_covering": "Not permitted except for religious reasons; the facial features from the bottom of the chin to the top of the forehead and both edges of the face must be clearly shown.",
+   "children": "Only for applicants under 4 years, who are not photographed at the Passport Seva Kendra / Post Office PSK: bring one recent printed photo to the appointment. Applicants aged 4 and over are photographed at the PSK/POPSK and need no photo.",
+   "max_photo_age_months": null,
+   "home_photo_accepted": true,
+   "photo_capture": "self",
+   "print_requirement": "lab_print_only",
+   "confidence": "medium",
+   "verified_on": "2026-12-03",
+   "sources": [
+    {
+     "url": "https://services1.passportindia.gov.in/psp/FaqServicesAvailable",
+     "title": "Passport Seva FAQ: services available (minor applicants below 4 years carry a photograph)",
+     "publisher": "Ministry of External Affairs, Passport Seva"
+    },
+    {
+     "url": "https://www.passportindia.gov.in/AppOnlineProject/pdf/GUIDELINES%20FOR%20CAPTURING%20PHOTOGRAPHS%20FOR%20MINORS_v2.1.pdf",
+     "title": "Guidelines for capturing photographs for minors below 4 years of age, v2.1",
+     "publisher": "Ministry of External Affairs, Passport Seva"
+    },
+    {
+     "url": "https://www.passportindia.gov.in/AppOnlineProject/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+     "title": "Passport Application Form Instruction Booklet V3.0 (Photograph section)",
+     "publisher": "Ministry of External Affairs, Passport Seva"
+    }
+   ]
+  },
+  {
    "id": "in-evisa",
    "country_code": "IN",
    "country": "India",
@@ -2599,6 +2653,21 @@
      "url": "https://indianembassyusa.gov.in/News?id=250090",
      "title": "Migration to a New Version of Passport Seva Portal (GPSP 2.0)",
      "publisher": "Embassy of India, Washington DC"
+    },
+    {
+     "url": "https://web.archive.org/web/20260630065051/https://services.vfsglobal.com/one-pager/india/united-states-of-america/passport-services/pdf/new_adult_reissue_of_passport---MAY-2026-.pdf",
+     "title": "Adult checklist - Re-issue of passport (May 2026), VFS Global USA, archived",
+     "publisher": "VFS Global for the Embassy of India, Washington"
+    },
+    {
+     "url": "https://web.archive.org/web/20260826024248/https://visa.vfsglobal.com/one-pager/india/uk/passport-services/english/pdf/Indian-passport-checklist-adult-07-02-2025-new.pdf",
+     "title": "Indian passport checklist - Adult (VFS UK), archived",
+     "publisher": "VFS Global for the High Commission of India, London"
+    },
+    {
+     "url": "https://web.archive.org/web/20260515031226/https://www.vfsglobal.com/one-pager/india/australia/passport-services/English/pdf/passport-checklist-adult-2026.pdf",
+     "title": "Passport application checklist for adult 2026 (VFS Australia), archived",
+     "publisher": "VFS Global for the High Commission of India, Canberra"
     }
    ]
   },
@@ -2631,17 +2700,32 @@
    "expression": "natural expression (no grinning, frowning or raised eyebrows), eyes open, both edges of face visible, head centred, both ears visible",
    "glasses": "Photo with eyes hidden under coloured or dark glasses not accepted; glare on eyeglasses should be avoided with a slight upward or downward tilt of the head.",
    "head_covering": "Not permitted except for religious reasons; facial features from bottom of chin to top of forehead and both edges of the face must be clearly visible.",
-   "children": null,
+   "children": "Children under 4 do not have their photo taken at the Passport Seva Kendra: bring one recent colour print, 45 x 35 mm (4.5 x 3.5 cm), white background, face 80-85% of the photo, full head from hair to chin, centred, eyes open (Passport Seva FAQ; Guidelines for capturing photographs for minors below 4 years, v2.1).",
    "max_photo_age_months": null,
    "home_photo_accepted": false,
    "photo_capture": "office",
    "print_requirement": "photo_paper_recommended",
    "confidence": "high",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-12-03",
    "sources": [
     {
      "url": "https://www.passportindia.gov.in/AppOnlineProject/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
      "title": "Passport Application Form Instruction Booklet V3.0 (Photograph section)",
+     "publisher": "Ministry of External Affairs, Passport Seva"
+    },
+    {
+     "url": "https://services1.passportindia.gov.in/psp/FaqServicesAvailable",
+     "title": "Passport Seva FAQ: services available (photo at PSK, children under 4)",
+     "publisher": "Ministry of External Affairs, Passport Seva"
+    },
+    {
+     "url": "https://www.passportindia.gov.in/AppOnlineProject/pdf/GUIDELINES%20FOR%20CAPTURING%20PHOTOGRAPHS%20FOR%20MINORS_v2.1.pdf",
+     "title": "Guidelines for capturing photographs for minors below 4 years of age, v2.1",
+     "publisher": "Ministry of External Affairs, Passport Seva"
+    },
+    {
+     "url": "https://www.passportindia.gov.in/AppOnlineProject/pdf/Advisory.pdf",
+     "title": "General Advisory (updated 16.9.2023)",
      "publisher": "Ministry of External Affairs, Passport Seva"
     }
    ]
@@ -3208,7 +3292,7 @@
    "home_photo_accepted": false,
    "photo_capture": "office",
    "print_requirement": "photo_paper_recommended",
-   "confidence": "medium",
+   "confidence": "low",
    "verified_on": "2026-10-03",
    "sources": [
     {
@@ -4628,30 +4712,51 @@
    "top_margin_mm": null,
    "background": {
     "allowed": [
-     "white"
+     "light grey",
+     "light blue"
     ],
-    "hex": "#FFFFFF"
+    "hex": null
    },
-   "expression": null,
-   "glasses": null,
-   "head_covering": null,
+   "expression": "Front-facing, face centred, looking at the camera.",
+   "glasses": "No dark (tinted) glasses.",
+   "head_covering": "Face and ears must be uncovered.",
    "children": null,
-   "max_photo_age_months": null,
-   "home_photo_accepted": null,
-   "photo_capture": "unknown",
+   "max_photo_age_months": 6,
+   "home_photo_accepted": true,
+   "photo_capture": "self",
    "print_requirement": "photo_paper_recommended",
-   "confidence": "low",
-   "verified_on": "2026-10-03",
+   "confidence": "medium",
+   "verified_on": "2026-12-03",
    "sources": [
     {
-     "url": "https://www.demarchesmaroc.com/demande-de-cnie-marocaine/",
-     "title": "Comment obtenir votre CNIE (third party)",
-     "publisher": "demarchesmaroc.com"
+     "url": "https://adala.justice.gov.ma/api/uploads/2025/02/27/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.20.521%20%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%A3%20%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-1740673016703.pdf",
+     "title": "Décret n° 2.20.521 pris pour l'application de la loi n° 04.20 relative à la CNIE (texte publié)",
+     "publisher": "Ministère de la Justice – adala.justice.gov.ma"
     },
     {
-     "url": "https://marocains-du-monde.org/cnie-marocaine-guide-mre/",
-     "title": "CNIE marocaine MRE 2026 (third party)",
-     "publisher": "marocains-du-monde.org"
+     "url": "https://web.archive.org/web/20210418083340/https://www.cnie.ma/assets/pdfs/CNIE_decret_ar.pdf",
+     "title": "Décret n° 2.20.521 relatif à la carte nationale d'identité électronique (BO n° 6908, 13 août 2020), archived from cnie.ma",
+     "publisher": "Royaume du Maroc (Bulletin officiel), via cnie.ma"
+    },
+    {
+     "url": "https://web.archive.org/web/20210622071015/https://www.cnie.ma/static/procedure",
+     "title": "Procédure CNIE (archived)",
+     "publisher": "DGSN – cnie.ma"
+    },
+    {
+     "url": "https://web.archive.org/web/20200929050846/https://www.cnie.ma/static/procedure/normes-photographies",
+     "title": "Normes des photographies (archived)",
+     "publisher": "DGSN – cnie.ma"
+    },
+    {
+     "url": "https://www.consulat.ma/fr/delivrance-de-la-cnie-pour-la-premiere-fois",
+     "title": "Délivrance de la CNIE pour la première fois",
+     "publisher": "Ministère des Affaires étrangères – consulat.ma"
+    },
+    {
+     "url": "https://www.consulat.ma/fr/renouvellement-de-la-cnie",
+     "title": "Renouvellement de la CNIE",
+     "publisher": "Ministère des Affaires étrangères – consulat.ma"
     }
    ]
   },
@@ -8822,6 +8927,11 @@
     {
      "url": "https://www.uscis.gov/sites/default/files/document/forms/i-131instr.pdf",
      "title": "Form I-131 Instructions (edition 01/20/25) — photographs, 3.5 MP note",
+     "publisher": "uscis.gov"
+    },
+    {
+     "url": "https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20251212-PhotographReuse.pdf",
+     "title": "Policy alert PA-2025-29: Photograph reuse for identity documents (12 Dec 2025)",
      "publisher": "uscis.gov"
     }
    ]
